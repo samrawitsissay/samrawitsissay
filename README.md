@@ -1,78 +1,127 @@
-# 👩‍💻 Samrawit Sissay
+# Samrawit Sissay | Full-Stack Developer & AI Enthusiast
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=24&color=00C4FF&center=true&vCenter=true&width=600&lines=⚡+Building+ideas+into+reality...;🚀+Flutter+Developer+%7C+Backend+Engineer;💡+Engineer+%7C+Problem+Solver+%7C+Innovator" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=23&duration=3000&pause=1000&color=E98A69&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Mobile+Application+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Technology+That+Solves+Real+Problems" alt="Typing SVG" />
 </p>
 
-**Flutter Developer | Backend Developer | Electrical & Computer Engineer | Marketing Enthusiast**  
-📍 Addis Ababa, Ethiopia  
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-00C4FF?style=flat&logo=netlify)](https://samrawitsissay.netlify.app/)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/samrawit-sissay-646556294)  
-[![Email](https://img.shields.io/badge/Email-red?style=flat&logo=gmail)](mailto:samrawitsissayg.michael@gmail.com)
+<p align="center">
+  <a href="https://samrawit-portfolio.ethiodeploy.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-E98A69?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/samrawit-sissay-646556294">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:samrawitsissayg.michael@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-## 🚀 About Me
-Solution-oriented developer passionate about building scalable applications and solving real-world problems.  
-I thrive in **mobile development, backend systems, and machine learning**, blending engineering with creativity.  
+## 👋 About Me
+
+I'm **Samrawit Sissay**, a Full-Stack Developer and AI Enthusiast based in Addis Ababa, Ethiopia.
+
+With a background in Electrical and Computer Engineering and Marketing Management, I enjoy combining technical problem-solving with creative thinking to build useful digital solutions.
+
+My interests include:
+
+- 📱 Mobile application development with Flutter and Dart.
+- 🌐 Full-stack web development and backend engineering.
+- 🤖 Artificial Intelligence and Machine Learning.
+- 🔌 Software solutions that connect technology with real-world systems.
+- 💡 Exploring innovative ideas and learning new technologies.
+
+I'm passionate about continuous learning, collaborating with others, and turning ideas into practical applications.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Technologies & Tools
 
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=dart,java,python,php,js,html,css" alt="Programming Languages" />
+</p>
+
+### Frameworks & Development
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,laravel,django,spring,firebase,tailwind" alt="Frameworks" />
+</p>
+
+### Databases & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,postman" alt="Databases and Tools" />
+</p>
+
+### AI & Machine Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" alt="AI and Machine Learning" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+Here are some projects that reflect my interests and development experience.
+
+| Project | Description | Technologies |
+|---|---|---|
+| **TAVLIQ – Café Management System** | A management solution for café operations. | Laravel, Vue.js, Flutter |
+| **AI Adaptive Traffic Light System** | An intelligent traffic management project using computer vision. | Python, YOLOv8, OpenCV, Arduino |
+| **Pi Parents Portal** | A mobile application developed for school-parent communication. | Flutter, Dart, REST APIs |
+| **SIMS & AALSB Portals** | Institutional management system backend. | Java, Spring Boot, PostgreSQL |
+| **TriageSync** | A healthcare-focused hackathon project. | Python, Django REST Framework |
+| **Supervised Machine Learning** | Practical machine learning experiments and model development. | Python, Scikit-learn |
+
+<p align="center">
+  <a href="https://samrawit-portfolio.ethiodeploy.app">
+    <img src="https://img.shields.io/badge/Explore%20All%20Projects-My%20Portfolio-E98A69?style=for-the-badge" alt="Explore Projects" />
+  </a>
+</p>
 
 ---
 
 ## 🎓 Education
 
-🎓 **B.Sc. Electrical & Computer Engineering (Computer Stream)**  
-Addis Ababa Science and Technology University (2021–2026)  
+**B.Sc. Electrical & Computer Engineering**  
+Addis Ababa Science and Technology University (AASTU)
 
-🎓 **B.A. Marketing Management**  
-St. Mary’s University Ethiopia (2022–2026)  
+**B.A. Marketing Management**  
+St. Mary's University, Ethiopia
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Overview
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=samrawitsissay&theme=tokyonight" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=samrawitsissay&theme=github_dark" alt="GitHub Profile Summary" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=samrawitsissay&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=samrawitsissay&theme=tokyonight" />
+  <img width="47%" src="https://github-readme-stats.vercel.app/api?username=samrawitsissay&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samrawitsissay&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
 </p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=samrawitsissay&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=samrawitsissay&theme=tokyonight&utcOffset=3" />
-</p>
-
 
 ---
 
 ## 🌍 Languages
 
-- 🇪🇹 Amharic – Fluent  
-- 🇬🇧 English – Proficient  
+- 🇪🇹 **Amharic:** Fluent
+- 🇬🇧 **English:** Proficient
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
-🌐 [Portfolio](https://samrawitsissay.netlify.app/)  
-📧 [Email](mailto:samrawitsissayg.michael@gmail.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/samrawit-sissay-646556294)  
+I'm always interested in connecting with developers, learning from others, collaborating on meaningful projects, and exploring new opportunities.
 
----
+<p align="center">
+  <a href="https://samrawitsissay.ethiodeploy.app">Portfolio</a> •
+  <a href="https://github.com/samrawitsissay">GitHub</a> •
+  <a href="https://www.linkedin.com/in/samrawit-sissay-646556294">LinkedIn</a> •
+  <a href="mailto:samrawitsissayg.michael@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <i>"Building with purpose. Learning without limits."</i>
+</p>
